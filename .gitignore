@@ -1,0 +1,14 @@
+# --- Données protégées par copyright ---
+# Le texte intégral et les PDF des livres ne sont pas redistribuables.
+# Seuls les fichiers "Sample" restent suivis.
+data/books/**/*.pdf
+data/books/**/*.txt
+!data/books/**/*Sample*.pdf
+!data/books/**/*Sample*.txt
+
+# --- Python / Poetry ---
+__pycache__/
+.venv/
+
+# --- Config locale ---
+.claude/settings.local.json
