@@ -1,4 +1,4 @@
-# A Song of Ice and Fire — Analyse textuelle
+# Data of Ice and Fire
 
 Projet d'analyse textuelle de la saga *A Song of Ice and Fire* de George R.R. Martin, basé **uniquement sur les livres** (romans, novellas et *Fire & Blood*) — pas sur les séries TV.
 
@@ -31,7 +31,7 @@ Les PDF et le texte intégral des livres ne sont **pas** inclus dans ce dépôt 
 ## Projet
 
 - Python ≥ 3.13, géré avec [Poetry](https://python-poetry.org/)
-- Code source dans `src/a_song_of_ice_and_fire/`
+- Code source dans `src/data_of_ice_and_fire/`
 - Tests dans `tests/`
 
 ```bash
